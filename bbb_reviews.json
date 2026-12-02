@@ -23,8 +23,8 @@
   {
     "id": "abc-pro",
     "bbb_url": "https://www.bbb.org/us/ca/van-nuys/profile/general-contractor/abraham-building-consulting-1216-885407/customer-reviews",
-    "total_reviews": "0",
-    "average_rating": null,
+    "total_reviews": "2",
+    "average_rating": "5",
     "error": null
   },
   {
@@ -44,15 +44,15 @@
   {
     "id": "payless-kitchen-cabinets",
     "bbb_url": "https://www.bbb.org/us/ca/glendale/profile/floor-coverings/carpet-wagon-glendale-inc-1216-22000132/customer-reviews",
-    "total_reviews": "28",
-    "average_rating": "4.61",
+    "total_reviews": "29",
+    "average_rating": "4.62",
     "error": null
   },
   {
     "id": "payless-bath-makeover",
     "bbb_url": "https://www.bbb.org/us/ca/glendale/profile/floor-coverings/carpet-wagon-glendale-inc-1216-22000132/customer-reviews",
-    "total_reviews": "28",
-    "average_rating": "4.61",
+    "total_reviews": "29",
+    "average_rating": "4.62",
     "error": null
   },
   {
